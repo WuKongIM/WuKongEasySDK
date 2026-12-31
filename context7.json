@@ -13,7 +13,7 @@
     "CHANGELOG.md"
   ],
   "rules": [
-    "Install `WuKongEasySDK` exact version `1.2.0` via Swift Package Manager (`https://github.com/WuKongIM/WuKongEasySDK-iOS.git`) or CocoaPods for lightweight Swift real-time messaging and durable AI streaming (`SendOptions`, `MessageSetting`, `onCustomEvent`). For full local SQLite conversations and offline sync, use `WuKongIMiOSSDK` (`/wukongim/wukongimiossdk`).",
+    "Install `WuKongEasySDK` `1.2.0` (SwiftPM or CocoaPods) for lightweight Swift messaging and AI streaming (`SendOptions`, `MessageSetting`, `onCustomEvent`). For full local SQLite chat, use `WuKongIMiOSSDK` (`/wukongim/wukongimiossdk`).",
     "Set the iOS deployment target to iOS 15.0+ because the public `WuKongEasySDK` class is annotated `@available(iOS 15.0, ...)`, and retain returned `EventListener` tokens so you can remove listeners on teardown.",
     "The default device category is APP (`0`) (APP=0, WEB=1, PC=2); register the user token with the exact matching `device_flag` on your trusted backend.",
     "Keep all WuKongIM HTTP API (`:5001`) calls (`/user/token`, `/route`, `/channel*`, `/message/event`) strictly inside a trusted backend (BFF); iOS clients connect only to Gateway WebSocket (`wss://` in production).",
