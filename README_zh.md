@@ -208,8 +208,8 @@ class ChatManager: ObservableObject {
 
 ## 文档
 
-- [WuKongIM 文档](https://docs.wukongim.com)
-- [API 参考](https://docs.wukongim.com/sdk/ios)
+- [WuKongIM iOS EasySDK 文档](https://docs.githubim.com/zh/sdk/easy/ios/getting-started)
+- [iOS 流式消息指南](https://docs.githubim.com/zh/sdk/easy/ios/streaming)
 - [CocoaPods 发布指南](docs/COCOAPODS_PUBLISHING_zh.md)
 - [Podspec 维护指南](docs/PODSPEC_MAINTENANCE.md)
 

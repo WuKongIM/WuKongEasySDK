@@ -248,8 +248,8 @@ pod spec lint WuKongEasySDK.podspec --allow-warnings
 
 ## Documentation
 
-- [WuKongIM Documentation](https://docs.wukongim.com)
-- [API Reference](https://docs.wukongim.com/sdk/ios)
+- [WuKongIM Documentation](https://docs.githubim.com/en/sdk/easy/ios/getting-started)
+- [iOS Streaming Guide](https://docs.githubim.com/en/sdk/easy/ios/streaming)
 - [CocoaPods Setup Guide](docs/COCOAPODS_SETUP.md)
 - [Release Guide](docs/RELEASE_GUIDE.md)
 

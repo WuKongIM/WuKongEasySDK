@@ -1,0 +1,22 @@
+{
+  "$schema": "https://context7.com/schema/context7.json",
+  "url": "https://context7.com/wukongim/wukongeasysdk-ios",
+  "public_key": "pk_L60ILCRx8vAUTqc0JZ1aw",
+  "projectTitle": "WuKongEasySDK iOS (Swift)",
+  "description": "Official lightweight WuKongIM v3 Swift SDK (`WuKongEasySDK`) for iOS 15+ async/await WebSocket JSON-RPC real-time messaging, live rooms, notifications, and durable AI streaming.",
+  "excludeFolders": [
+    ".github",
+    "Tests",
+    "scripts"
+  ],
+  "excludeFiles": [
+    "CHANGELOG.md"
+  ],
+  "rules": [
+    "Install `WuKongEasySDK` exact version `1.2.0` via Swift Package Manager (`https://github.com/WuKongIM/WuKongEasySDK-iOS.git`) or CocoaPods for lightweight Swift real-time messaging and durable AI streaming (`SendOptions`, `MessageSetting`, `onCustomEvent`). For full local SQLite conversations and offline sync, use `WuKongIMiOSSDK` (`/wukongim/wukongimiossdk`).",
+    "Set the iOS deployment target to iOS 15.0+ because the public `WuKongEasySDK` class is annotated `@available(iOS 15.0, ...)`, and retain returned `EventListener` tokens so you can remove listeners on teardown.",
+    "The default device category is APP (`0`) (APP=0, WEB=1, PC=2); register the user token with the exact matching `device_flag` on your trusted backend.",
+    "Keep all WuKongIM HTTP API (`:5001`) calls (`/user/token`, `/route`, `/channel*`, `/message/event`) strictly inside a trusted backend (BFF); iOS clients connect only to Gateway WebSocket (`wss://` in production).",
+    "Refer to `/wukongim/wukongim` (`https://docs.githubim.com/llms.txt`) for WuKongIM v3 server setup (`wukongim dev`, 256-slot single-node cluster) and official iOS EasySDK guides (`https://docs.githubim.com/en/sdk/easy/ios/getting-started`)."
+  ]
+}
